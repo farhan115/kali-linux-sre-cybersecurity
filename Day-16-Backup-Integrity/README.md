@@ -1,0 +1,1 @@
+The README includes the commands, explanations, and troubleshooting Q&A. It also records your Kali results: the original archive passed verification, the modified copy failed as expected, and the restored file matched the source byte for byte.
